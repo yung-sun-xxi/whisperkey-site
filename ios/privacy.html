@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhisperKey Dictation Privacy Policy</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Privacy</div>
+      <h1>WhisperKey Dictation Privacy Policy</h1>
+      <p class="muted">Effective December 17, 2026</p>
+
+      <p>WhisperKey Dictation is a dictation app for iPhone and Apple Watch made by Alexander Stepanenkov. It turns your speech into text with OpenAI's transcription service, using your own OpenAI API key. This policy explains where your recordings, your text and your key go.</p>
+
+      <h2>What leaves your iPhone</h2>
+      <ul>
+        <li><strong>Your recording, to OpenAI.</strong> When you dictate, the app sends the recording, with the transcription model and the language you chose, to OpenAI's transcription API, signed with your API key. OpenAI sends back the text. The request goes straight from your iPhone to OpenAI; there is no developer server in between.</li>
+        <li><strong>Your API key, to OpenAI.</strong> Every transcription request carries your key, because OpenAI requires it. When you save a key, the app also checks it once with OpenAI's models endpoint, unless you choose "Save without checking".</li>
+      </ul>
+      <p>What OpenAI keeps from these requests, and for how long, is set by OpenAI under your own OpenAI account, not by this app. See OpenAI's <a href="https://openai.com/policies/privacy-policy/">Privacy Policy</a> and its <a href="https://openai.com/policies/">terms and policies</a>.</p>
+
+      <h2>What the developer receives</h2>
+      <p>Nothing. WhisperKey Dictation has no account, no developer server, no analytics, no advertising and no tracking. It does not collect, sell or share personal data, and it contains no third-party code that does.</p>
+
+      <h2>Stored on your iPhone</h2>
+      <ul>
+        <li><strong>Your API key</strong> is kept in the iOS Keychain on your iPhone. It is never written into the shortcut, the history, the logs or notifications. Settings, "Delete API key" removes it.</li>
+        <li><strong>History, favorites and statistics</strong> (the text of your transcriptions, the ones you marked as favorites, and counts and totals of your dictations) stay on your iPhone, in the app's own storage. "Clear history", "Remove from favorites" and "Reset statistics" delete them, and history keeps no more entries than the limit you set. Deleting the app deletes all of them.</li>
+        <li><strong>Recordings</strong> are deleted once they are transcribed. If a transcription fails, the recording is kept on your iPhone so you can try again, and it is deleted as soon as it is transcribed or after a week at most.</li>
+        <li><strong>Logs.</strong> The app writes technical events to the iPhone's system log: which model and language were used, how long a recording was, how many characters came back, and which error occurred. The log never contains your text, your recording or your key, and it stays on your device.</li>
+      </ul>
+      <p>Like other app data, this is included in your iPhone backups if you make them.</p>
+
+      <h2>Apple Watch</h2>
+      <p>A recording made on Apple Watch is sent to your iPhone directly between your own devices, over Apple's WatchConnectivity, with no server in between. Your iPhone then sends it to OpenAI as described above. The watch app itself connects to no server.</p>
+
+      <h2>Clipboard</h2>
+      <p>The dictation shortcut copies the finished text to your clipboard. If Universal Clipboard is on, iOS can make that text available on your other devices signed in to the same Apple Account; that is an iOS feature under Apple's privacy policy.</p>
+
+      <h2>Microphone and notifications</h2>
+      <p>The microphone is used only while you are recording. Notifications about a finished or failed dictation are created on your iPhone.</p>
+
+      <h2>Children</h2>
+      <p>WhisperKey Dictation is not directed at children and collects no data from anyone.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be published at this address with a new date.</p>
+
+      <h2>Contact</h2>
+      <p><a href="mailto:yung.sun.xxi@gmail.com?subject=WhisperKey%20Dictation">yung.sun.xxi@gmail.com</a></p>
+
+      <div class="nav">
+        <a class="button" href="../index.html">Back</a>
+        <a class="button" href="./support.html">Support</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
